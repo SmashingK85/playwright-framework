@@ -1,0 +1,5 @@
+launch Browser
+launch URL
+Test 2 completed
+test completed
+close Browser
